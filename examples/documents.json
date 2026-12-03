@@ -1,0 +1,5 @@
+{
+  "documents": [
+    {"id":"DOC-EXAMPLE-001","date":"2026-12-14","number":"ПП-EX-001","party":"ООО «Пример»","inn":"9900000100","direction":"in","amount":15500000,"account":"Расчётный • 40701","category":"Выручка"}
+  ]
+}
